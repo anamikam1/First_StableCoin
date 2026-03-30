@@ -1,0 +1,3 @@
+A stablecoing that is Anchored or Pegged to the USD. We will use a Chainlink Price Feed and set a function to exchange ETH and Bitcoin
+Stability mechanism is Algorithmic (A decentralized stablecoin). People can only mint the stablecoin with enough collateral
+Collateral type is exogenous (Crypto). We will use Ethereum and Bitcoin a collateral
